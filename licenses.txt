@@ -1,6 +1,6 @@
 BLACK VEIN / ЧЁРНАЯ ЖИЛА
 Original game, character geometry, animations, effects and modelled props.
-Original music, recorded-style rain and combat sound effects created with OpenAI Sound. Additional procedural foley mixed with Web Audio.
+Original music, rain, surf, desert wind, wagon, bell and combat sound effects created with OpenAI Sound. Additional procedural foley mixed with Web Audio.
 Original hero illustrations, observatory mosaic and ability/item sheets created with OpenAI Image Generation.
 Scanned materials, vegetation and rocks from Poly Haven. CC0 1.0. Converted to WebP or simplified GLB geometry.
 https://polyhaven.com/license
@@ -11,6 +11,7 @@ https://polyhaven.com/a/boulder_01
 https://polyhaven.com/a/brown_leather
 https://polyhaven.com/a/brown_mud_rocks_01
 https://polyhaven.com/a/castle_wall_slates
+https://polyhaven.com/a/coast_sand_01
 https://polyhaven.com/a/cobblestone_floor_05
 https://polyhaven.com/a/cobblestone_floor_07
 https://polyhaven.com/a/dark_rock_02
@@ -24,6 +25,7 @@ https://polyhaven.com/a/grass_bermuda_01
 https://polyhaven.com/a/large_castle_door
 https://polyhaven.com/a/large_iron_gate
 https://polyhaven.com/a/marble_tiles
+https://polyhaven.com/a/medieval_blocks_03
 https://polyhaven.com/a/metal_plate_02
 https://polyhaven.com/a/mossy_rock
 https://polyhaven.com/a/mossy_stone_wall
@@ -36,6 +38,7 @@ https://polyhaven.com/a/rock_moss_set_01
 https://polyhaven.com/a/rock_moss_set_02
 https://polyhaven.com/a/root_cluster_01
 https://polyhaven.com/a/root_cluster_02
+https://polyhaven.com/a/sand_03
 https://polyhaven.com/a/shrub_02
 https://polyhaven.com/a/single_root
 https://polyhaven.com/a/stone_fire_pit
